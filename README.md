@@ -1,6 +1,4 @@
-npm run dev
-    Santai, bos, nggak usah ngegas. Ini teks lengkap isi file `README.md` yang tinggal kamu *copy-paste* langsung tanpa ribet:
-```markdown
+
 # Helpdesk & Ticketing System Application
 
 Aplikasi Helpdesk dan Ticketing System berbasis web yang dirancang untuk mengelola, melacak, dan menyelesaikan laporan kendala secara efisien. Aplikasi ini dibangun menggunakan **Laravel** sebagai backend robust dan **Vue.js 3** sebagai frontend reaktif, yang dihubungkan secara *seamless* menggunakan **Inertia.js** untuk menciptakan pengalaman Full-Stack SPA (Single Page Application) tanpa perlu membangun API terpisah.
